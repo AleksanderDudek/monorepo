@@ -1117,6 +1117,10 @@
         grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
         gap: 28px;
       }
+      .video-single {
+        max-width: 360px;
+        margin: 0 auto;
+      }
       .video-card {
         background: var(--card);
         border: 1px solid var(--border);
@@ -1527,6 +1531,56 @@
       <div class="scroll-hint">
         <span>Szczegóły oferty</span>
         <i class="fa-solid fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- ==================== WIDEO — BACHATA W 82 SEKUNDY ==================== -->
+    <section class="section" style="background: var(--bg2)">
+      <div class="container">
+        <div
+          class="sec-label reveal"
+          style="justify-content: center; display: flex"
+        >
+          Zobacz sami
+        </div>
+        <h2 class="sec-title reveal" style="text-align: center">
+          Bachata w <span class="gradient-text">82 sekundy</span>
+        </h2>
+        <p
+          class="sec-sub reveal d1"
+          style="text-align: center; margin-left: auto; margin-right: auto"
+        >
+          Krótki przedsmak tego, czego nauczą się Wasi studenci.
+        </p>
+
+        <div class="video-single">
+          <div class="video-card reveal d1">
+            <div class="video-ratio video-ratio--shorts">
+              <iframe
+                src="https://www.youtube.com/embed/uHDs0CMNv8M?rel=0"
+                title="Bachata w 82 sekundy — YouTube Shorts"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="video-info">
+              <span class="video-tag video-tag--shorts"
+                ><i class="fa-brands fa-youtube"></i> Shorts</span
+              >
+              <p>Bachata w 82 sekundy</p>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
